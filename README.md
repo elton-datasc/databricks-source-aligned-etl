@@ -1,6 +1,8 @@
-# databricks-source-aligned-etl
+# 1. databricks-source-aligned-etl
+
 End-to-end data engineering project implementing exploratory data analysis, source-aligned data modeling, data quality, Delta Lake, declarative pipelines and CI/CD automation using Databricks, PySpark and GitHub Actions.
 **Objectives**
+
 - Perform exploratory data analysis (EDA).
 - Identify inconsistencies, duplicates, and null values.
 - Prepare a Source-to-Target Mapping document.
@@ -11,6 +13,4 @@ End-to-end data engineering project implementing exploratory data analysis, sour
 - Implement automated tests.
 - Build a CI/CD pipeline using GitHub Actions.
 
-**2. Project Architecture**
-
-
+## 2. Project Architecture
