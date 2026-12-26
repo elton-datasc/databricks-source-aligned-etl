@@ -1,0 +1,26 @@
+[project]
+name = "databricks-source-aligned-etl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Elton_Guilherme", email = "elton-guilherme@hotmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pyspark==4.0.1",
+]
+
+[project.scripts]
+databricks-source-aligned-etl = "databricks_source_aligned_etl:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pyyaml>=6.0.5",
+    "ruff>=0.17.8",
+]

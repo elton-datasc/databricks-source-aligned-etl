@@ -1,0 +1,10 @@
+id,nm_cliente,cpf,email,dt_nascimento,vl_renda,st_cliente,dt_atualizacao
+1,Joao Silva,11111111111,joao@email.test,1990-05-10,3500.50,A,2026-01-10 08:00:00
+2,Maria Souza,22222222222,maria@email.test,1985-08-20,5200.00,A,2026-01-10 09:00:00
+3,Pedro Lima,33333333333,-,1995-01-15,---,I,2026-01-10 10:00:00
+4,Ana Costa,44444444444,ana@email.test,1988-03-12,7800.00,A,2026-01-10 11:00:00
+5,--,55555555555,teste,invalid,abc,X,2026-01-10 12:00:00
+6,Carlos Lima,66666666666,´,1992-09-10,4500.00,A,2026-01-10 13:00:00
+1,Joao Silva,11111111111,joao@email.test,1990-05-10,4000.00,A,2026-01-11 08:00:00
+7,Paulo Santos,77777777777,paulo@email.test,1991-04-20,-500.00,A,2026-01-10 14:00:00
+8,Julia Melo,88888888888,julia@email.test,1999-07-01,,A,2026-01-10 15:00:00
